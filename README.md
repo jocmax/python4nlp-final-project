@@ -6,5 +6,6 @@ Uni-Username: dex73kok
 
 AI Usage:
 
-- Guidance on setting up (which items to put in .gitignore, fixing corrupted pip installs, tips on working more efficiently)
+- Guidance on setting up environment (fixing download errors, tips on working more efficiently, early warnings and future error prevention)
+- Further guidance on necessary functions that aren't yet taught in practicals from gitlab
 -
