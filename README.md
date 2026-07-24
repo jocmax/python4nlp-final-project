@@ -14,7 +14,7 @@ Key Findings:
 List of Files:
 
 - main.ipynb: the main experiment code
-- HHU_NLP_Maximilian_final_report.pdf: the final report
+- 3204735.pdf: the final report
 - Documentation.docx: screenshots of what the output should look like
 - requirements.txt: a list of things to install with pip
 
